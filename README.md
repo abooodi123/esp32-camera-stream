@@ -1,8 +1,12 @@
 # ESP32-S3 Camera Stream
 
-A small wireless camera. An ESP32-S3 captures JPEG images and sends them over Wi-Fi to a desktop viewer, which shows them live and can start and stop the stream.
+A small wireless camera. A microcontroller captures JPEG images and sends them over Wi-Fi to a desktop viewer, which shows them live and can start and stop the stream.
 
-![The viewer showing the live stream](docs/viewer.jpg)
+**Built with:** MicroPython, Python (Tkinter, OpenCV), TCP sockets, ESP32-S3, ArduCAM OV2640
+
+![The viewer on a laptop showing the live stream](docs/stream.gif)
+
+*The camera is pointed at the laptop, so the viewer shows itself.*
 
 ## How it works
 
