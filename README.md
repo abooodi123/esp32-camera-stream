@@ -6,7 +6,7 @@ A small wireless camera. A microcontroller captures JPEG images and sends them o
 
 ![The viewer on a laptop showing the live stream](docs/stream.gif)
 
-*The camera is pointed at the laptop, so the viewer shows itself.*
+*The camera is pointed at the laptop, so the viewer shows itself. Recorded with an earlier version of the code.*
 
 ## How it works
 
